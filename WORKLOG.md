@@ -1094,3 +1094,11 @@ Wikisource copy spells it. Lyrics in a ::: details fold; an English gist verse b
 drafted and shown to him. No subject: none on the list fits; Society or a new "Music"
 offered, he said "publish" without choosing, so it went out with none (check.py WARN).
 /journal/brahmam-okkate/, [Listening]; still images/listening/2026-11-27-brahmam-okkate.jpg.
+
+## 2026-12-01 — Quote: How you do anything
+
+Kalyan asked for "Bruce Lee's" line, found in his vault: Derek Sivers, *Character predicts
+your future* (no source given); Farnam Street Brain Food, Harley Finkelstein's family
+motto; David Senra, *Founders*: "it's credited [to] Bruce Lee but it's probably not". Told
+this, he said "post the quote to Bruce Lee / anonymous": credited "Anonymous, often
+attributed to Bruce Lee". /journal/how-you-do-anything/, [Quotes].
