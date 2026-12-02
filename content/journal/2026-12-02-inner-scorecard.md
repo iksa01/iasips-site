@@ -6,7 +6,7 @@ type: quote
 ---
 The big question about how people behave is whether they’ve got an Inner Scorecard or an Outer Scorecard. It helps if you can be satisfied with an Inner Scorecard.
 
-<cite>Warren Buffett, in Alice Schroeder, [*The Snowball*](https://www.amazon.in/s?k=The+Snowball+Alice+Schroeder), 2008</cite>
+<cite>Warren Buffett (1930–2026), in Alice Schroeder, [*The Snowball*](https://www.amazon.in/s?k=The+Snowball+Alice+Schroeder), 2008</cite>
 
 ---
 
