@@ -1119,3 +1119,11 @@ three woven in on his word: low-background steel, model collapse ("heading into"
 "already in"), collector's fallacy. Closing: Warren Buffett died 1 Dec 2026, aged 96 (Berkshire;
 ABC, CBC, Fox Business), and his "Read 500 pages" line, as Todd Combs remembers it (Quote
 Investigator). /journal/the-dead-internet-theory/, [Notes, AI].
+
+## 2026-12-02 (b) — Quote: Inner scorecard (Warren Buffett)
+
+Kalyan, the day Buffett's death was reported: "sep post quote waren buffett rip". Words as in
+Alice Schroeder, *The Snowball* (2008), Buffett on the Inner and Outer Scorecard (wording checked
+against Farnam Street; chapter and page not confirmed). Commentary on the page only: his "rip".
+Briefly added to the end of The Dead Internet Theory locally, then taken out on his word: a
+separate post. /journal/inner-scorecard/, [Quotes].
