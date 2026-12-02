@@ -1102,3 +1102,20 @@ your future* (no source given); Farnam Street Brain Food, Harley Finkelstein's f
 motto; David Senra, *Founders*: "it's credited [to] Bruce Lee but it's probably not". Told
 this, he said "post the quote to Bruce Lee / anonymous": credited "Anonymous, often
 attributed to Bruce Lee". /journal/how-you-do-anything/, [Quotes].
+
+## 2026-12-02 — The Dead Internet Theory
+
+Kalyan's dictated note, after learning that bots now use the web more than people, with three
+links and a16z's chart (images/charts/2026-12-02-bots-vs-humans.jpg, credited "a16z, from NP
+Digital, Imperva, Graphite and OpenRouter data"; kept on his word). Fast Company returned 403 to
+WebFetch and the Forbes fetch was refused, so both were read in his own Chrome via the browse tool
+(his instruction; now the standing way). Sources: Dani Di Placido, Forbes, 16 Jan 2024 (the
+definition, 4chan, Agora Road 2021, The Atlantic's "ur-text"); Rita McGrath, Fast Company,
+28 Jul 2026 (Cloudflare 57.5%, "just a measurement dispute", Human Security 7,851%); Olivia and
+Justine Moore, a16z, 10 Nov 2026; Paul Graham, "Writes and Write-Nots", Oct 2024 (the tweet he
+remembered was not found; the essay is the nearest, told to him). His takeaway built as "Two
+loops" (model collapse; the quote loop) and "Three kinds of people". Names searched on his ask;
+three woven in on his word: low-background steel, model collapse ("heading into", his choice over
+"already in"), collector's fallacy. Closing: Warren Buffett died 1 Dec 2026, aged 96 (Berkshire;
+ABC, CBC, Fox Business), and his "Read 500 pages" line, as Todd Combs remembers it (Quote
+Investigator). /journal/the-dead-internet-theory/, [Notes, AI].
