@@ -1,6 +1,6 @@
 ---
-title: "If, read by Michael Caine"
-sub: "Rudyard Kipling’s poem, recited by Sir Michael Caine (1933–2026)"
+title: "Rest in peace, Sir Michael Caine"
+sub: "Rudyard Kipling’s “If—”, recited by Sir Michael Caine (1933–2026)"
 date: 2026-12-02 09:19:07
 tags: [Listening]
 type: note

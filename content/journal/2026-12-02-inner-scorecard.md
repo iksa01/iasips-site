@@ -1,5 +1,5 @@
 ---
-title: "Inner scorecard"
+title: "Inner scorecard: rest in peace, Warren Buffett"
 date: 2026-12-02 08:56:26
 tags: [Quotes]
 type: quote
