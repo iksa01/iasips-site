@@ -1127,3 +1127,11 @@ Alice Schroeder, *The Snowball* (2008), Buffett on the Inner and Outer Scorecard
 against Farnam Street; chapter and page not confirmed). Commentary on the page only: his "rip".
 Briefly added to the end of The Dead Internet Theory locally, then taken out on his word: a
 separate post. /journal/inner-scorecard/, [Quotes].
+
+## 2026-12-02 (c) — Listening: If, read by Michael Caine
+
+Kalyan: "https://youtu.be/EEFMVIfl2UY rest in peace michael cain post new post". Michael Caine
+died 1 Dec 2026, aged 93, at home in London (NPR, CBC, CBS, Variety). The video: "IF, Rudyard
+Kipling's poem, recited by Sir Michael Caine", channel sigunat, 4 min 35 s (oEmbed). No subject:
+none on the list fits (check.py WARN, as Brahmam okkate). /journal/if-read-by-michael-caine/,
+[Listening]; still images/listening/2026-12-02-if-michael-caine.jpg.
