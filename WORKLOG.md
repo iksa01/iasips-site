@@ -1135,3 +1135,14 @@ died 1 Dec 2026, aged 93, at home in London (NPR, CBC, CBS, Variety). The video:
 Kipling's poem, recited by Sir Michael Caine", channel sigunat, 4 min 35 s (oEmbed). No subject:
 none on the list fits (check.py WARN, as Brahmam okkate). /journal/if-read-by-michael-caine/,
 [Listening]; still images/listening/2026-12-02-if-michael-caine.jpg.
+
+## 2026-12-27 — Link: In praise of imperfection (Duvvuri Subbarao)
+
+Kalyan pasted two paragraphs of Subbarao's Open Page piece (The Hindu, 27 Dec 2026; title,
+author and date checked on the page, the passage itself is behind the paywall and stands as he
+pasted it). He asked for the idea in his vault, chose Steinbeck (*East of Eden*, ch. 53), and
+added Lombardi and Peter Sims with his own line, dictated and tidied: healthy perfectionism is
+driven from inside and keeps us from mediocrity. Sims from Derek Sivers' notes on *Little Bets*
+(the book itself not checked). Lombardi: the vault's podcast transcript differs, so the wording
+is the published one (Bart Starr's account; Carlson, *Game of My Life*, 2004, p. 149, via Barry
+Popik). /journal/in-praise-of-imperfection/, [Press, Society] — first use of both.
