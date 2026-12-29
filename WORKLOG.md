@@ -1146,3 +1146,13 @@ driven from inside and keeps us from mediocrity. Sims from Derek Sivers' notes o
 (the book itself not checked). Lombardi: the vault's podcast transcript differs, so the wording
 is the published one (Bart Starr's account; Carlson, *Game of My Life*, 2004, p. 149, via Barry
 Popik). /journal/in-praise-of-imperfection/, [Press, Society] — first use of both.
+
+## 2026-12-29 — Listening: Impossible is nothing (Tom Cruise's stunts)
+
+Kalyan sent https://youtu.be/tX2kOScVzVQ: "motivation for the no of tries, impossible is nothing
+staying true to the craft". Video: "Mission Impossible 7 - Tom Cruise Most Extreme Stunts",
+channel Xplained, 12 Jul 2023, 9 min. The figures (over 500 skydives, 13,000 motocross jumps, six
+real jumps in a day) are from its transcript. "We see the one jump. The craft is in the 13,000
+before it." was drafted, shown to him, approved with "publish". Told that the title is also the
+Adidas slogan. No subject: none on the list fits (check.py WARN).
+/journal/impossible-is-nothing/, [Listening]; still images/listening/2026-12-29-tom-cruise-stunts.jpg.
