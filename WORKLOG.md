@@ -1156,3 +1156,20 @@ real jumps in a day) are from its transcript. "We see the one jump. The craft is
 before it." was drafted, shown to him, approved with "publish". Told that the title is also the
 Adidas slogan. No subject: none on the list fits (check.py WARN).
 /journal/impossible-is-nothing/, [Listening]; still images/listening/2026-12-29-tom-cruise-stunts.jpg.
+
+## 2026-12-30 — Link: 15 Predictions for AI in 2027 (Mustafa Suleyman)
+
+Kalyan sent https://x.com/mustafasuleyman/status/2137942334503370810 "just as a list post". Read in
+his Chrome (X refused the public route). The 15 headlines only, verbatim; the glosses in square
+brackets (RSI, KYC, SSAs) are the agent's, shown to him. No line from him.
+/journal/15-predictions-for-ai-in-2027/, [Notes, AI].
+
+## 2026-12-30 (b) — 15 predictions for AI in government
+
+Kalyan asked for 15 of his own on AI and administration, India and the world, researched on X. The
+draft was the agent's, shown to him; "also add links to each post and post it". Sources, each page
+read: Free Press Journal, Dataful, Open Contracting, PTI (NewsDrum), CAShorts (from The Hindu), The
+Quint, Al Jazeera / The Reporters' Collective (two), PIB, Storyboard18, Hindusthan Samachar, OCCRP.
+Changed from the draft for want of a good source: "18 of 50 ministries" (one X post) became 762 uses
+in 62 ministries. Left out: "107 RTI activists killed" (not confirmed); the Indian Express Economic
+Survey item (not found). /journal/15-predictions-for-ai-in-government/, [Notes, AI].
