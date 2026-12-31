@@ -1173,3 +1173,11 @@ Quint, Al Jazeera / The Reporters' Collective (two), PIB, Storyboard18, Hindusth
 Changed from the draft for want of a good source: "18 of 50 ministries" (one X post) became 762 uses
 in 62 ministries. Left out: "107 RTI activists killed" (not confirmed); the Indian Express Economic
 Survey item (not found). /journal/15-predictions-for-ai-in-government/, [Notes, AI].
+
+## 2026-12-31 — Quote: Climb the mountain (David McCullough Jr.)
+
+Kalyan pasted a note on the line's origin: "post as quote". The original wording, not the
+question form shared online (often wrongly given to Epictetus). Both sentences checked word for
+word against the transcript in The Swellesley Report (5 Jun 2012), linked from the name; it says
+the speech was "last Friday", so 1 June 2012, as his note has it. No commentary.
+/journal/climb-the-mountain/, [Quotes].
