@@ -78,7 +78,7 @@ at 92% brightness. Every colour in screen.css is a token so both modes stay in s
     main: one column, max 680px, centred, 24px gutters (18px on phones)
     ── 1px rule ──
     footer: centred, 14px grey, after Jason Santa Maria's v5 (one line, bullets):
-            © 2026 Kalyan Inampudi • Substack • Instagram • X • RSS
+            © 2027 Kalyan Inampudi • Substack • Instagram • X • RSS
             (one line only, 2026-11-22: site.colophon[0], then site.externals' `short`
             labels; on phones the links drop to their own line)
 
@@ -100,7 +100,9 @@ categories, permalink, speed, GEO, SEO". Nothing visible on the page changes.
   tags) and a BreadcrumbList (Home › Journal › category › entry); a quote entry adds the
   Quotation and its creator, a link entry cites the linked work and its author. About is a
   ProfilePage; the stream, journal, category and archive pages are CollectionPages.
-- **Previews**: og:image is the entry's first picture, else site.ogImage, with its alt;
+- **Previews**: og:image is the entry's first picture, else site.ogImage
+  (images/og.jpg, 1200×630, design change 2026-12-31: white, the name in bold Georgia --ink, a
+  --rule hairline, "Quotes, books, press, talks and notes" italic --muted, iasips.in --link), with its alt;
   twitter:site from the X link; article:section and article:tag.
 - **Speed**: the first picture of a page's first entry loads at once with
   fetchpriority="high" (the largest thing in view); every other picture stays lazy.

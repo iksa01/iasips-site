@@ -1181,3 +1181,12 @@ question form shared online (often wrongly given to Epictetus). Both sentences c
 word against the transcript in The Swellesley Report (5 Jun 2012), linked from the name; it says
 the speech was "last Friday", so 1 June 2012, as his note has it. No commentary.
 /journal/climb-the-mountain/, [Quotes].
+
+## 2026-12-31 (b) — footer year 2027; the link preview picture (design change)
+
+Kalyan: "design change: footer year 2027 make other simple changes".
+- Footer: © 2027 (site.colophon[0]; typed by hand, so it needs changing each year).
+- images/og.jpg redrawn in the current look, at the same address: the old one still showed the
+  Colly masthead in red League Gothic. Words from the site's own title and description.
+  DESIGN §4, §4a.
+- Left alone: subjects for the three Listening posts (a new subject needs his word).
