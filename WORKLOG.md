@@ -1190,3 +1190,16 @@ Kalyan: "design change: footer year 2027 make other simple changes".
   Colly masthead in red League Gothic. Words from the site's own title and description.
   DESIGN §4, §4a.
 - Left alone: subjects for the three Listening posts (a new subject needs his word).
+
+## 2027-01-01 — Listening: Stay hungry, stay foolish (Steve Jobs; Prasthanam)
+
+Kalyan sent https://www.youtube.com/watch?v=UF8uR6Z6KLc with his reading: hunger is the fire in
+Deva Katta's *Prasthanam* (2010; his Telugu, matching the romanised lines on
+movie-dialogues.worthview.com; the speaking character is not named there), foolish is the Socratic
+paradox, stay humble, keep learning. Video: "Steve Jobs' 2005 Stanford Commencement Address",
+channel Stanford, 15 min; the speech is of 12 June 2005. The four words are from the back cover of
+Stewart Brand's *Whole Earth Epilog* (1974); Brand's own account (the hitchhiker, Tim Ferriss Show
+transcript) was told to him, not used. The `sub:`, the English gist and "Foolish is what keeps it a
+lamp" were drafted, shown to him, approved with "publish". YouTube's largest still is 480px. No
+subject (check.py WARN). /journal/stay-hungry-stay-foolish/, [Listening]; still
+images/listening/2027-01-01-steve-jobs-stanford.jpg.
